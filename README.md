@@ -1,6 +1,6 @@
 <div align="center">
 
-# Cheese
+# wdqiao
 
 CS / Engineering freshman at SUSTech · Builder & Hackathon Enthusiast
 
@@ -19,7 +19,7 @@ I like turning ideas into working things: models that see, hardware that respond
 
 - **2nd Prize** — NOIP (National Olympiad in Informatics in Provinces)
 - **2nd Prize, Team Lead** — Campus Accessibility Public-Good Hackathon
-- **Contributor** — [Shuren Study Buddy](https://github.com/qiaowoo/shuren-study-buddy), a campus study-partner platform (200+ DAU)
+- **Contributor** — [open-skydive](https://github.com/Valen-Team/open-skydive), an open-source cross-platform desktop agent (300+ stars)
 - **Currently building** — BayHack 2026 (Vision · Hardware · UI · AI Agents)
 
 ## Stack
@@ -44,8 +44,8 @@ I like turning ideas into working things: models that see, hardware that respond
 
 | Project | What it is |
 | --- | --- |
-| [shuren-study-buddy](https://github.com/qiaowoo/shuren-study-buddy) | Campus study-partner matching platform for SUSTech students |
-| [open-skydive](https://github.com/qiaowoo/open-skydive) | Cross-platform desktop agent steered by voice or text, with local ASR and OCR |
+| [open-skydive](https://github.com/Valen-Team/open-skydive) | Cross-platform desktop agent steered by voice or text, with local ASR and OCR |
+| [shuren-study-buddy](https://github.com/QianMo0729/shuren-study-buddy) | Campus study-partner matching platform for SUSTech students (200+ DAU) |
 
 ## Connect
 
