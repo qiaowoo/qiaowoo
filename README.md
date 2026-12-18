@@ -51,18 +51,3 @@ I like turning ideas into working things: models that see, hardware that respond
 
 [![X](https://img.shields.io/badge/X-18181b?style=flat-square&logo=x&logoColor=white)](https://x.com/cheesekf1)
 [![GitHub](https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=white)](https://github.com/qiaowoo)
-</p></p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
