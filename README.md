@@ -1,6 +1,6 @@
 <div align="center">
 
-# wdqiao
+# Cheese
 
 CS / Engineering freshman at SUSTech · Builder & Hackathon Enthusiast
 
